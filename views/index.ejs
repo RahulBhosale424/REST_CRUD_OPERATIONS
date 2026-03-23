@@ -8,9 +8,11 @@
 <body>
     <h1>Quara posts</h1>
     <% for(post of posts) { %>
-        <div>
+        <div class="post">
             <h3>@<%= post.username %></h3>
             <p><%= post.content %></p>
+            <br>
+            <a href="http://localhost:3000/posts/<%=post.id%>">See in Detail</a>
         </div>
     <%}%>
 
