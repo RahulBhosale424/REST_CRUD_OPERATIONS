@@ -13,7 +13,11 @@
             <p><%= post.content %></p>
             <br>
             <a href="http://localhost:3000/posts/<%=post.id%>">See in Detail</a>
-        </div>
+            <a href="http://localhost:3000/posts/<%=post.id%>/edit">Edit</a>
+            <form method="post" action="/posts/<%=post.id%>?_method=DELETE">
+                <button>Delete</button>
+            </form>      
+          </div>
     <%}%>
 
     <br>
